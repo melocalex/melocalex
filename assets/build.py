@@ -15,7 +15,7 @@ THEMES = {
     "light": dict(bg="#ffffff", panel="#f6f8fa", border="#d0d7de", fg="#1f2328", text="#424a53", muted="#656d76", chip="#eaeef2"),
 }
 ACCENT = {"ai": "#14b8a6", "platform": "#8b5cf6", "chain": "#f59e0b", "play": "#ec4899"}
-LANG = {"Python": "#3572A5", "TypeScript": "#3178c6", "C": "#555555", "Rust": "#dea584"}
+LANG = {"Python": "#3572A5", "TypeScript": "#3178c6", "C": "#555555", "Rust": "#dea584", "Swift": "#F05138"}
 
 
 def t(x, y, s, size, fill, weight=400, family=SANS, anchor="start"):
@@ -77,14 +77,50 @@ def numbers(th):
     return svg(1000, 110, b, ", ".join(f"{n} {l}" for n, l in NUMBERS))
 
 
+# Real output from Iris: Stage 0 on the diff, then validate_review_dict on four model answers.
+IRIS_ROWS = [("says \"LGTM\" on this diff", "blocker", "#ef4444"),
+             ("quotes a line the diff lacks", "fix · unproven", "#f59e0b"),
+             ("quotes the added line exactly", "blocker", "#ef4444"),
+             ("reads half, claims \"complete\"", "inconclusive", "#8b949e")]
+
+
+def iris_demo(th):
+    b = [f'<rect width="1000" height="300" rx="12" fill="{th["bg"]}" stroke="{th["border"]}"/>',
+         f'<rect x="0" y="0" width="1000" height="6" rx="3" fill="{ACCENT["ai"]}"/>',
+         t(32, 52, "Iris", 26, th["fg"], 800),
+         t(92, 52, "the model proposes, Python decides", 18, th["muted"], 500),
+         t(968, 50, "real output · no API key", 13, th["muted"], 500, anchor="end")]
+    # Left: the diff and the Stage 0 finding.
+    b.append(f'<rect x="32" y="76" width="450" height="196" rx="10" fill="{th["panel"]}" stroke="{th["border"]}"/>')
+    b.append(t(52, 104, "app/client.py", 13, th["muted"], 600, MONO))
+    for i, line in enumerate(["+ import requests", "+ r = requests.get(url, verify=False, timeout=5)"]):
+        b.append(t(52, 134 + i * 24, line, 13, "#16a34a" if th is THEMES["light"] else "#3fb950", 500, MONO))
+    b.append(f'<line x1="52" y1="184" x2="462" y2="184" stroke="{th["border"]}"/>')
+    b.append(t(52, 210, "STAGE 0 · 0 LLM TOKENS", 11, ACCENT["ai"], 700, MONO))
+    b += chips(52, 224, ["blocker"], th, "#ef4444", 12)
+    b.append(t(136, 241, "TLS certificate verification disabled", 13, th["text"], 500))
+    # Right: four model answers and the verdict Python derives.
+    b.append(t(512, 100, "IF THE MODEL…", 11, th["muted"], 700, MONO))
+    b.append(t(968, 100, "PYTHON RETURNS", 11, th["muted"], 700, MONO, "end"))
+    for i, (said, verdict, color) in enumerate(IRIS_ROWS):
+        y = 116 + i * 40
+        b.append(f'<rect x="512" y="{y}" width="456" height="32" rx="8" fill="{th["panel"]}" stroke="{th["border"]}"/>')
+        b.append(t(526, y + 21, said, 14, th["text"], 500))
+        w = int(len(verdict) * 12 * 0.6) + 20
+        b.append(f'<rect x="{956 - w}" y="{y + 5}" width="{w}" height="22" rx="11" fill="{th["chip"]}"/>')
+        b.append(t(956 - w / 2, y + 20, verdict, 12, color, 700, anchor="middle"))
+    return svg(1000, 300, b, "Iris: the model proposes, Python decides. " + "; ".join(
+        f"if the model {s}, Python returns {v}" for s, v, _ in IRIS_ROWS))
+
+
 # slug, title, kind, two lines of copy, highlight chips, languages
 CARDS = [
     ("iris", "Iris", "ai", ["Self-hosted PR reviewer. The model proposes,", "Python checks the evidence and owns the verdict."],
      ["832 PRs", "36 repos", "MCP · GitHub App"], ["Python"]),
     ("curator-os", "Curator OS", "play", ["A $30 MIPS handheld with 169 MB RAM becomes", "an offline, bilingual video-game museum."],
      ["6,120 games", "C99", "EN / PT-BR"], ["C", "Python"]),
-    ("telepatia", "Telepatia File Platform", "platform", ["One upload service for every team: quarantine,", "safety gate, CAS storage, outbox, DLQ."],
-     ["vendor-agnostic", "on-prem ready", "OpenTelemetry"], ["TypeScript"]),
+    ("comm-harness", "Comm Harness", "ai", ["Quiet pre-send check for Slack, Telegram and", "WhatsApp drafts. Silent when the draft is fine."],
+     ["EN / PT-BR / ES", "macOS + Chrome", "local-first"], ["Swift"]),
     ("lighteye", "LightEye", "ai", ["Ask what's on TV now. Answers cite the probe", "that backs them, or say \"I don't know\"."],
      ["1,169 channels", "EPG", "live site"], ["TypeScript"]),
     ("replay", "Replay", "platform", ["Expense-policy simulator: replay 24 weeks of", "purchases before a new limit goes live."],
@@ -119,6 +155,7 @@ def main():
     for name, th in THEMES.items():
         (OUT / f"banner-{name}.svg").write_text(banner(th))
         (OUT / f"numbers-{name}.svg").write_text(numbers(th))
+        (OUT / f"iris-demo-{name}.svg").write_text(iris_demo(th))
         for slug, *rest in CARDS:
             (OUT / "cards" / f"{slug}-{name}.svg").write_text(card(th, *rest))
 

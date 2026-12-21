@@ -12,6 +12,14 @@ Head of AI and Forward Deployed Engineer at [BloomX](https://github.com/bloomx-t
   <img src="assets/numbers-light.svg" alt="R$100k+ card sales per day, agent-built · 1,438 PR reviews by Iris' lineage · 6,120 games in an offline museum · 18 years shipping production code" width="100%">
 </picture>
 
+## Spotlight: Iris
+
+A code reviewer where the model can't talk its way past the rules. Stage 0 checks the diff with plain Python, then Python decides which model findings count.
+
+<a href="https://github.com/melocalex/iris#see-it-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/iris-demo-dark.svg"><img src="assets/iris-demo-light.svg" alt="Iris: the model proposes, Python decides. On a diff with verify=False, Stage 0 reports a blocker. If the model says LGTM, the verdict stays blocker. If it quotes a line the diff lacks, the finding becomes fix, unproven. If it quotes the added line exactly, the blocker stays. If it read half the diff but claims complete, the verdict is inconclusive." width="100%"></picture></a>
+
+[See it work](https://github.com/melocalex/iris#see-it-work): seven real catches and a script you can run in a minute, no API key.
+
 ## Featured work
 
 <p align="center">
@@ -20,7 +28,7 @@ Head of AI and Forward Deployed Engineer at [BloomX](https://github.com/bloomx-t
 </p>
 
 <p align="center">
-<a href="https://github.com/melocalex/telepatia-file-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/telepatia-dark.svg"><img src="assets/cards/telepatia-light.svg" alt="Telepatia File Platform" width="49%"></picture></a>
+<a href="https://github.com/melocalex/comm-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/comm-harness-dark.svg"><img src="assets/cards/comm-harness-light.svg" alt="Comm Harness" width="49%"></picture></a>
 <a href="https://github.com/melocalex/lighteye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lighteye-dark.svg"><img src="assets/cards/lighteye-light.svg" alt="LightEye" width="49%"></picture></a>
 </p>
 
@@ -38,7 +46,7 @@ Head of AI and Forward Deployed Engineer at [BloomX](https://github.com/bloomx-t
 
 ## More from the workshop
 
-**Agents and dev tools** · [furniture-vision-search](https://github.com/melocalex/furniture-vision-search) (photo in, ranked matches out, eval harness first) · [agent-knowledge-demo](https://github.com/melocalex/agent-knowledge-demo) (AGENTS.md, skills and memory owned by CI) · [canopy](https://github.com/melocalex/canopy) (agents don't say done, they prove it) · [applyos](https://github.com/melocalex/applyos) (local-first job applications, you approve every fill) · [comm-harness](https://github.com/melocalex/comm-harness) (quiet pre-send check for Slack, Telegram, WhatsApp)
+**Agents and dev tools** · [furniture-vision-search](https://github.com/melocalex/furniture-vision-search) (photo in, ranked matches out, eval harness first) · [agent-knowledge-demo](https://github.com/melocalex/agent-knowledge-demo) (AGENTS.md, skills and memory owned by CI) · [canopy](https://github.com/melocalex/canopy) (agents don't say done, they prove it) · [applyos](https://github.com/melocalex/applyos) (local-first job applications, you approve every fill)
 
 **Security and research** · [prediction-bot-research](https://github.com/melocalex/prediction-bot-research) (31k rounds, walk-forward, honest verdict: no edge) · [OpenSense_sessions_exploits](https://github.com/melocalex/OpenSense_sessions_exploits) (Foundry exploit PoCs) · [DamnVulnerableDefi-solutions](https://github.com/melocalex/DamnVulnerableDefi-solutions) · [mini-amm](https://github.com/melocalex/mini-amm) (a ~100-line AMM for a UFSC lecture)
 
