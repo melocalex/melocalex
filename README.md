@@ -33,6 +33,7 @@ Head of AI and Forward Deployed Engineer at [BloomX](https://github.com/bloomx-t
 <a href="https://github.com/melocalex/ethSight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ethsight-dark.svg"><img src="assets/cards/ethsight-light.svg" alt="ethSight" width="49%"></picture></a>
 <a href="https://github.com/melocalex/FounderVillage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/foundervillage-dark.svg"><img src="assets/cards/foundervillage-light.svg" alt="FounderVillage" width="49%"></picture></a>
 </p>
+
 **Try them live:** [Replay](https://replay-policy-simulator.vercel.app) · [LightEye](https://melocalex.github.io/lighteye/) · [Aria](https://aria-music-store.streamlit.app/)
 
 ## More from the workshop
