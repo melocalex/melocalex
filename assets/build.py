@@ -44,9 +44,10 @@ def banner(th):
          t(48, 92, "Alexandre Melo", 48, th["fg"], 800),
          t(48, 130, "Head of AI · Forward Deployed Engineer", 20, th["text"], 500),
          t(48, 156, "Florianópolis · shipping since 2008 · blockchain since 2020 · AI since 2022", 14, th["muted"])]
-    b += chips(48, 182, ["AI agents in production"], th, ACCENT["ai"], 13)
-    b += chips(239, 182, ["payments"], th, ACCENT["platform"], 13)
-    b += chips(336, 182, ["on-chain security"], th, ACCENT["chain"], 13)
+    x = 48
+    for label, kind in [("AI agents in production", "ai"), ("payments", "platform"), ("on-chain security", "chain")]:
+        b += chips(x, 182, [label], th, ACCENT[kind], 13)
+        x += int(len(label) * 13 * 0.6) + 20 + 8
     # Right panel: the working method as a tiny terminal.
     b.append(f'<rect x="640" y="40" width="320" height="160" rx="10" fill="{th["panel"]}" stroke="{th["border"]}"/>')
     for i, c in enumerate(["#ff5f57", "#febc2e", "#28c840"]):

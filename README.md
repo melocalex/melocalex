@@ -15,47 +15,23 @@ Head of AI and Forward Deployed Engineer at [BloomX](https://github.com/bloomx-t
 ## Featured work
 
 <p align="center">
-  <a href="https://github.com/melocalex/iris"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/iris-dark.svg">
-    <img src="assets/cards/iris-light.svg" alt="Iris" width="49%">
-  </picture></a>
-  <a href="https://github.com/melocalex/Curator-OS"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/curator-os-dark.svg">
-    <img src="assets/cards/curator-os-light.svg" alt="Curator OS" width="49%">
-  </picture></a>
+<a href="https://github.com/melocalex/iris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/iris-dark.svg"><img src="assets/cards/iris-light.svg" alt="Iris" width="49%"></picture></a>
+<a href="https://github.com/melocalex/Curator-OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/curator-os-dark.svg"><img src="assets/cards/curator-os-light.svg" alt="Curator OS" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/melocalex/telepatia-file-platform"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/telepatia-dark.svg">
-    <img src="assets/cards/telepatia-light.svg" alt="Telepatia File Platform" width="49%">
-  </picture></a>
-  <a href="https://github.com/melocalex/lighteye"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/lighteye-dark.svg">
-    <img src="assets/cards/lighteye-light.svg" alt="LightEye" width="49%">
-  </picture></a>
+<a href="https://github.com/melocalex/telepatia-file-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/telepatia-dark.svg"><img src="assets/cards/telepatia-light.svg" alt="Telepatia File Platform" width="49%"></picture></a>
+<a href="https://github.com/melocalex/lighteye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lighteye-dark.svg"><img src="assets/cards/lighteye-light.svg" alt="LightEye" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/melocalex/replay"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/replay-dark.svg">
-    <img src="assets/cards/replay-light.svg" alt="Replay" width="49%">
-  </picture></a>
-  <a href="https://github.com/melocalex/music-store-ai-agent"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/aria-dark.svg">
-    <img src="assets/cards/aria-light.svg" alt="Aria, the music-store agent" width="49%">
-  </picture></a>
+<a href="https://github.com/melocalex/replay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/replay-dark.svg"><img src="assets/cards/replay-light.svg" alt="Replay" width="49%"></picture></a>
+<a href="https://github.com/melocalex/music-store-ai-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aria-dark.svg"><img src="assets/cards/aria-light.svg" alt="Aria, the music-store agent" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/melocalex/ethSight"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ethsight-dark.svg">
-    <img src="assets/cards/ethsight-light.svg" alt="ethSight" width="49%">
-  </picture></a>
-  <a href="https://github.com/melocalex/FounderVillage"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/foundervillage-dark.svg">
-    <img src="assets/cards/foundervillage-light.svg" alt="FounderVillage" width="49%">
-  </picture></a>
+<a href="https://github.com/melocalex/ethSight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ethsight-dark.svg"><img src="assets/cards/ethsight-light.svg" alt="ethSight" width="49%"></picture></a>
+<a href="https://github.com/melocalex/FounderVillage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/foundervillage-dark.svg"><img src="assets/cards/foundervillage-light.svg" alt="FounderVillage" width="49%"></picture></a>
 </p>
 **Try them live:** [Replay](https://replay-policy-simulator.vercel.app) · [LightEye](https://melocalex.github.io/lighteye/) · [Aria](https://aria-music-store.streamlit.app/)
 
