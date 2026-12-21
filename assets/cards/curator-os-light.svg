@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Curator OS: A $30 MIPS handheld with 169 MB RAM becomes an offline, bilingual video-game museum.">
+<rect x="0.5" y="0.5" width="479" height="199" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="479" height="6" rx="3" fill="#ec4899"/>
+<text x="24" y="50" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">Curator OS</text>
+<text x="24" y="82" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">A $30 MIPS handheld with 169 MB RAM becomes</text>
+<text x="24" y="104" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">an offline, bilingual video-game museum.</text>
+<rect x="24" y="124" width="99" height="24" rx="12" fill="#eaeef2"/>
+<text x="34" y="140.32" fill="#ec4899" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">6,120 games</text>
+<rect x="131" y="124" width="41" height="24" rx="12" fill="#eaeef2"/>
+<text x="141" y="140.32" fill="#ec4899" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">C99</text>
+<rect x="180" y="124" width="92" height="24" rx="12" fill="#eaeef2"/>
+<text x="190" y="140.32" fill="#ec4899" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">EN / PT-BR</text>
+<circle cx="30" cy="176" r="6" fill="#555555"/>
+<text x="42" y="181" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">C</text>
+<circle cx="74" cy="176" r="6" fill="#3572A5"/>
+<text x="86" y="181" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Python</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Replay: Expense-policy simulator: replay 24 weeks of purchases before a new limit goes live.">
+<rect x="0.5" y="0.5" width="479" height="199" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="479" height="6" rx="3" fill="#8b5cf6"/>
+<text x="24" y="50" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">Replay</text>
+<text x="24" y="82" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Expense-policy simulator: replay 24 weeks of</text>
+<text x="24" y="104" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">purchases before a new limit goes live.</text>
+<rect x="24" y="124" width="128" height="24" rx="12" fill="#eaeef2"/>
+<text x="34" y="140.32" fill="#8b5cf6" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">USD · BRL · MXN</text>
+<rect x="160" y="124" width="84" height="24" rx="12" fill="#eaeef2"/>
+<text x="170" y="140.32" fill="#8b5cf6" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">live demo</text>
+<circle cx="30" cy="176" r="6" fill="#3178c6"/>
+<text x="42" y="181" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">TypeScript</text>
+</svg>

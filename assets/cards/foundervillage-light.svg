@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="FounderVillage: Solana protocol for a founder community: earn an asset's tokens, share its rent on-chain.">
+<rect x="0.5" y="0.5" width="479" height="199" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="479" height="6" rx="3" fill="#f59e0b"/>
+<text x="24" y="50" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">FounderVillage</text>
+<text x="24" y="82" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Solana protocol for a founder community: earn</text>
+<text x="24" y="104" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">an asset's tokens, share its rent on-chain.</text>
+<rect x="24" y="124" width="63" height="24" rx="12" fill="#eaeef2"/>
+<text x="34" y="140.32" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">Anchor</text>
+<rect x="95" y="124" width="92" height="24" rx="12" fill="#eaeef2"/>
+<text x="105" y="140.32" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">Token-2022</text>
+<circle cx="30" cy="176" r="6" fill="#dea584"/>
+<text x="42" y="181" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Rust</text>
+<circle cx="98" cy="176" r="6" fill="#3178c6"/>
+<text x="110" y="181" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">TypeScript</text>
+</svg>
