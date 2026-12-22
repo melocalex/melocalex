@@ -23,11 +23,11 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
+- [iris#25](https://github.com/melocalex/iris/pull/25#pullrequestreview-6461473627) docs(readme): show what Iris does first<br><sub>Dec 22, commit e706d22 · inconclusive, 1 fix, 1 suggestion</sub>
+- [iris#24](https://github.com/melocalex/iris/pull/24#pullrequestreview-6461307353) fix(preflight): read a piece of Python that starts inside a string<br><sub>Dec 22, commit 1a3439e · inconclusive, 3 fixes, 1 suggestion, 1 before-merge check</sub>
+- [iris#23](https://github.com/melocalex/iris/pull/23#pullrequestreview-6460824431) fix(mcp): let a complete review reach a complete verdict<br><sub>Dec 22, commit 0a7f15e · inconclusive, 1 fix, 1 suggestion, 1 before-merge check</sub>
 - [iris#22](https://github.com/melocalex/iris/pull/22#pullrequestreview-6460449764) chore(ci): update the profile after each Iris review<br><sub>Dec 22, commit 89d7522 · inconclusive, 1 fix, 1 suggestion</sub>
 - [iris#21](https://github.com/melocalex/iris/pull/21#pullrequestreview-6460419340) feat(review): remember the preferences of a team<br><sub>Dec 22, commit 82803b3 · inconclusive, 1 suggestion, 2 before-merge checks</sub>
-- [iris#20](https://github.com/melocalex/iris/pull/20#pullrequestreview-6460299210) feat(linters): add ruff, hadolint, semgrep and eslint as built-in linters<br><sub>Dec 22, commit b856bf5 · inconclusive, 1 suggestion</sub>
-- [iris#17](https://github.com/melocalex/iris/pull/17#pullrequestreview-6459899430) feat(watcher): let signed GitHub events wake the watcher<br><sub>Dec 22, commit 3c9ac65 · inconclusive, 1 suggestion</sub>
-- [iris#19](https://github.com/melocalex/iris/pull/19#pullrequestreview-6459795469) feat(review): explain the change file by file<br><sub>Dec 22, commit 11cc2f0 · inconclusive</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
