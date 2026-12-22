@@ -42,16 +42,22 @@ def plain(text, limit):
 
 
 def row(pr, review):
-    """One README bullet, or None when the review does not start with a verdict line."""
+    """One README bullet, or None when the review does not start with a verdict line.
+
+    It says what she found at one commit. The PR may have changed or merged since.
+    """
     head = HEAD.match(review["body"] or "")
     if not head:
         return None
     repo = pr["repository_url"].rsplit("/", 1)[1]
     day = datetime.fromisoformat(review["submitted_at"])
-    details = [f"{day:%b} {day.day}", ", ".join(COUNT.findall(head[2])) or "nothing to fix"]
+    found = COUNT.findall(head[2])
+    if head[1] == "Inconclusive" or not found:
+        found.insert(0, "nothing to fix" if head[1] == "Clean" else head[1].lower())
+    details = [f"{day:%b} {day.day}, commit {(review['commit_id'] or 'unknown')[:7]}", ", ".join(found)]
     if finding := FINDING.search(review["body"]):
         details.append(plain(finding[1], 110))
-    return (f"- **{head[1].lower()}** · [{repo}#{pr['number']}]({review['html_url']}) {plain(pr['title'], 80)}"
+    return (f"- [{repo}#{pr['number']}]({review['html_url']}) {plain(pr['title'], 80)}"
             f"<br><sub>{' · '.join(details)}</sub>")
 
 

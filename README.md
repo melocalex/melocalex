@@ -20,14 +20,14 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 
 [See it work](https://github.com/melocalex/iris#see-it-work): seven real catches and a script you can run in a minute, no API key. [Iris](https://github.com/melocalex/iris) grew out of a private reviewer that covered 832 PRs across 36 repos. Python, runs over MCP or as a GitHub App.
 
-**Her latest reviews**, straight from GitHub:
+**Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
-- **clean** · [iris#9](https://github.com/melocalex/iris/pull/9#pullrequestreview-6439415738) docs(readme): add a See it work section with real output<br><sub>Dec 21 · nothing to fix</sub>
-- **blocker** · [iris#8](https://github.com/melocalex/iris/pull/8#pullrequestreview-6439165303) fix(preflight): stop failing open on indented or unparseable Python diff hunks<br><sub>Dec 21 · 2 blockers, 2 fixes · Unhandled ValueError and RecursionError crash Stage 0 preflight on malformed Python diffs</sub>
-- **blocker** · [iris#7](https://github.com/melocalex/iris/pull/7#pullrequestreview-6438780869) docs: restructure AGENTS.md as a full repository guide<br><sub>Dec 21 · 1 blocker, 1 suggestion</sub>
-- **clean** · [iris#6](https://github.com/melocalex/iris/pull/6#pullrequestreview-6438697899) docs: add AGENTS.md for coding agents working on the repo<br><sub>Dec 21 · nothing to fix</sub>
-- **blocker** · [iris#5](https://github.com/melocalex/iris/pull/5#pullrequestreview-6438471681) Harden review verdicts and add an opt-in GitHub watcher, source analysis and…<br><sub>Dec 21 · 1 blocker, 3 fixes, 1 suggestion · MCP validate\_review silently downgrades every model blocker to fix/unproven when diff is omitted</sub>
+- [melocalex#2](https://github.com/melocalex/melocalex/pull/2#pullrequestreview-6457732001) Show Iris's latest public reviews on the profile<br><sub>Dec 22, commit 8423a49 · 3 fixes, 1 suggestion</sub>
+- [iris#9](https://github.com/melocalex/iris/pull/9#pullrequestreview-6439415738) docs(readme): add a See it work section with real output<br><sub>Dec 21, commit c8deb9e · nothing to fix</sub>
+- [iris#8](https://github.com/melocalex/iris/pull/8#pullrequestreview-6439165303) fix(preflight): stop failing open on indented or unparseable Python diff hunks<br><sub>Dec 21, commit b1d307f · 2 blockers, 2 fixes · Unhandled ValueError and RecursionError crash Stage 0 preflight on malformed Python diffs</sub>
+- [iris#7](https://github.com/melocalex/iris/pull/7#pullrequestreview-6438780869) docs: restructure AGENTS.md as a full repository guide<br><sub>Dec 21, commit 8850cfd · 1 blocker, 1 suggestion</sub>
+- [iris#6](https://github.com/melocalex/iris/pull/6#pullrequestreview-6438697899) docs: add AGENTS.md for coding agents working on the repo<br><sub>Dec 21, commit c9447b4 · nothing to fix</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
