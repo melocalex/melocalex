@@ -76,9 +76,11 @@ class Limits(unittest.TestCase):
 
 
 class Run(unittest.TestCase):
-    def sent(self, *pairs):
-        """Issue numbers that main() sends when GitHub holds these issues and comments."""
+    def sent(self, *pairs, runs=1):
+        """Issue numbers that main() sends when GitHub holds these issues, comments and runs per person."""
         def get(path):
+            if "/runs?" in path:
+                return {"total_count": runs}
             page = int(path.rsplit("=", 1)[1])
             items = [i for i, _ in pairs]
             if "/comments?" in path:
@@ -99,6 +101,11 @@ class Run(unittest.TestCase):
             old = (issue(1, at=now, comments=len(padded)), padded)
             self.assertEqual(self.sent(old, (issue(2, at=now), [])), [])
             self.assertEqual(self.sent(old, (issue(3, user=8, at=now), [])), ["3"])
+
+    def test_questions_deleted_before_she_replies_still_count(self):
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.assertEqual(self.sent((issue(1, at=now), []), runs=ask.USER_MAX), ["1"])
+        self.assertEqual(self.sent((issue(1, at=now), []), runs=ask.USER_MAX + 1), [])
 
     def test_bystander_comments_do_not_block_a_question(self):
         now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

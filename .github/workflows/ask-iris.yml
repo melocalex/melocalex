@@ -23,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
+      actions: read # counts how often a person started this workflow
       contents: read
       issues: read
     steps:

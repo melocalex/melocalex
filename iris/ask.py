@@ -12,6 +12,7 @@ import os
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -40,6 +41,12 @@ def get_all(path):
         if len(batch) < 100:
             break
     return items
+
+
+def runs(repo, login, since):
+    """How often `login` started this workflow. Unlike a comment, a visitor cannot delete a run."""
+    query = urllib.parse.urlencode({"actor": login, "created": f">={since}", "per_page": 1})
+    return get(f"/repos/{repo}/actions/workflows/ask-iris.yml/runs?{query}")["total_count"]
 
 
 def thread(issue, comments, iris):
@@ -123,7 +130,8 @@ def main():
     threads = [(i, thread(i, get_all(f"/repos/{repo}/issues/{i['number']}/comments?") if i["comments"] else [], iris))
                for i in issues if i["user"] and i["user"]["type"] != "Bot" and "pull_request" not in i]
     for issue, messages in select(threads, since):
-        send(url, secret, *event(repo, issue, messages))
+        if runs(repo, issue["user"]["login"], since) <= USER_MAX:
+            send(url, secret, *event(repo, issue, messages))
 
 
 if __name__ == "__main__":
