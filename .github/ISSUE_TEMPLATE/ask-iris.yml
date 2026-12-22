@@ -1,0 +1,13 @@
+name: Ask Iris
+description: Ask Iris, a bot, about Alex's work or how she reviews code.
+title: "Ask Iris: "
+labels: ["ask-iris"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Up to 1,500 characters, in any language. This page is public, so leave out private details. Iris is a bot and does not speak for Alex.
+      placeholder: How do you stop a model from talking its way past a blocker?
+    validations:
+      required: true

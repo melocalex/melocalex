@@ -97,3 +97,5 @@ TypeScript · Python · Node.js · Solidity · Rust · C · PostgreSQL · Redis 
 ## Find me
 
 [X](https://x.com/melocalex) · [LinkedIn](https://www.linkedin.com/in/alexcmelo) · [OpenSense on YouTube](https://www.youtube.com/@opensensepw) · [Email](mailto:alexandre.carvalho.melo@gmail.com)
+
+**Or [ask Iris](https://github.com/melocalex/melocalex/issues/new?template=ask-iris.yml).** She replies on the issue. She's a bot and speaks for herself, not for me.
