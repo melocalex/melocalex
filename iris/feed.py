@@ -4,6 +4,7 @@ Run: python3 iris/feed.py
 Runs on a schedule in .github/workflows/iris-feed.yml with that workflow's own token, which cannot
 read private repositories. Only PRs that melocalex opened are listed, so nobody else can get text
 onto the profile by opening a PR.
+Test: python3 -m unittest discover iris
 """
 import json
 import os
@@ -20,8 +21,8 @@ BOT = "iris-melocalex[bot]"
 SHOWN = 5
 
 HEAD = re.compile(r"\*\*(Blocker|Inconclusive|Nonblocking|Clean)\*\*(.*)")
-COUNT = re.compile(r"\d+ (?:blocker|fix|suggestion|question)(?:e?s)?\b")
-FINDING = re.compile(r"\*\*F\d+ · \[[^\]]+\] (.+?)\*\* \(`blocker`")
+COUNT = re.compile(r"\d+ (?:blocker|fix|suggestion|question|before-merge check)(?:e?s)?\b")
+FINDING = re.compile(r"\*\*[FS]\d+ · \[[^\]]+\] (.+?)\*\* \(`blocker`")
 
 
 def get(path):
@@ -42,13 +43,8 @@ def plain(text, limit):
 
 
 def row(pr, review):
-    """One README bullet, or None when the review does not start with a verdict line.
-
-    It says what she found at one commit. The PR may have changed or merged since.
-    """
-    head = HEAD.match(review["body"] or "")
-    if not head:
-        return None
+    """One README bullet: what she found at one commit. The PR may have changed or merged since."""
+    head = HEAD.match(review["body"])
     repo = pr["repository_url"].rsplit("/", 1)[1]
     day = datetime.fromisoformat(review["submitted_at"])
     found = COUNT.findall(head[2])
@@ -67,11 +63,12 @@ def latest():
     search = urllib.parse.urlencode({"q": QUERY, "sort": "updated", "per_page": SHOWN * 2})
     for pr in get(f"/search/issues?{search}")["items"]:
         path = urllib.parse.urlparse(pr["repository_url"]).path
-        reviews = [r for r in get(f"{path}/pulls/{pr['number']}/reviews?per_page=100") if r["user"] and r["user"]["login"] == BOT]
+        reviews = [r for r in get(f"{path}/pulls/{pr['number']}/reviews?per_page=100")
+                   if r["user"] and r["user"]["login"] == BOT and r.get("submitted_at") and HEAD.match(r["body"] or "")]
         if reviews:
             newest = max(reviews, key=lambda r: r["submitted_at"])
             found.append((newest["submitted_at"], row(pr, newest)))
-    return [line for _, line in sorted(found, key=lambda f: f[0], reverse=True) if line][:SHOWN]
+    return [line for _, line in sorted(found, reverse=True)][:SHOWN]
 
 
 def splice(readme, rows):

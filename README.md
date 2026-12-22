@@ -23,10 +23,10 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
-- [melocalex#2](https://github.com/melocalex/melocalex/pull/2#pullrequestreview-6457732001) Show Iris's latest public reviews on the profile<br><sub>Dec 22, commit 8423a49 · 3 fixes, 1 suggestion</sub>
+- [melocalex#2](https://github.com/melocalex/melocalex/pull/2#pullrequestreview-6457732001) Show Iris's latest public reviews on the profile<br><sub>Dec 22, commit 8423a49 · 3 fixes, 1 suggestion, 1 before-merge check</sub>
 - [iris#9](https://github.com/melocalex/iris/pull/9#pullrequestreview-6439415738) docs(readme): add a See it work section with real output<br><sub>Dec 21, commit c8deb9e · nothing to fix</sub>
-- [iris#8](https://github.com/melocalex/iris/pull/8#pullrequestreview-6439165303) fix(preflight): stop failing open on indented or unparseable Python diff hunks<br><sub>Dec 21, commit b1d307f · 2 blockers, 2 fixes · Unhandled ValueError and RecursionError crash Stage 0 preflight on malformed Python diffs</sub>
-- [iris#7](https://github.com/melocalex/iris/pull/7#pullrequestreview-6438780869) docs: restructure AGENTS.md as a full repository guide<br><sub>Dec 21, commit 8850cfd · 1 blocker, 1 suggestion</sub>
+- [iris#8](https://github.com/melocalex/iris/pull/8#pullrequestreview-6439165303) fix(preflight): stop failing open on indented or unparseable Python diff hunks<br><sub>Dec 21, commit b1d307f · 2 blockers, 2 fixes, 1 before-merge check · Unhandled ValueError and RecursionError crash Stage 0 preflight on malformed Python diffs</sub>
+- [iris#7](https://github.com/melocalex/iris/pull/7#pullrequestreview-6438780869) docs: restructure AGENTS.md as a full repository guide<br><sub>Dec 21, commit 8850cfd · 1 blocker, 1 suggestion, 1 before-merge check · PR description references --no-verify (bypassed git/CI gate).</sub>
 - [iris#6](https://github.com/melocalex/iris/pull/6#pullrequestreview-6438697899) docs: add AGENTS.md for coding agents working on the repo<br><sub>Dec 21, commit c9447b4 · nothing to fix</sub>
 <!-- iris:reviews:end -->
 
