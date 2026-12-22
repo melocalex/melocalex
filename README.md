@@ -23,11 +23,11 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
-- [melocalex#2](https://github.com/melocalex/melocalex/pull/2#pullrequestreview-6457732001) Show Iris's latest public reviews on the profile<br><sub>Dec 22, commit 8423a49 · 3 fixes, 1 suggestion, 1 before-merge check</sub>
-- [iris#9](https://github.com/melocalex/iris/pull/9#pullrequestreview-6439415738) docs(readme): add a See it work section with real output<br><sub>Dec 21, commit c8deb9e · nothing to fix</sub>
-- [iris#8](https://github.com/melocalex/iris/pull/8#pullrequestreview-6439165303) fix(preflight): stop failing open on indented or unparseable Python diff hunks<br><sub>Dec 21, commit b1d307f · 2 blockers, 2 fixes, 1 before-merge check · Unhandled ValueError and RecursionError crash Stage 0 preflight on malformed Python diffs</sub>
-- [iris#7](https://github.com/melocalex/iris/pull/7#pullrequestreview-6438780869) docs: restructure AGENTS.md as a full repository guide<br><sub>Dec 21, commit 8850cfd · 1 blocker, 1 suggestion, 1 before-merge check · PR description references --no-verify (bypassed git/CI gate).</sub>
-- [iris#6](https://github.com/melocalex/iris/pull/6#pullrequestreview-6438697899) docs: add AGENTS.md for coding agents working on the repo<br><sub>Dec 21, commit c9447b4 · nothing to fix</sub>
+- [iris#12](https://github.com/melocalex/iris/pull/12#pullrequestreview-6458687204) test(evals): measure review quality with a live model (opt-in)<br><sub>Dec 22, commit e372db3 · inconclusive, 2 fixes, 1 suggestion</sub>
+- [iris#14](https://github.com/melocalex/iris/pull/14#pullrequestreview-6458552140) fix(preflight): stop comments and quotes from hiding code<br><sub>Dec 22, commit 70c9828 · inconclusive, 1 suggestion</sub>
+- [iris#13](https://github.com/melocalex/iris/pull/13#pullrequestreview-6458338079) fix(preflight): keep Python findings on their diff line<br><sub>Dec 22, commit 156d974 · inconclusive, 2 suggestions, 1 before-merge check</sub>
+- [iris#11](https://github.com/melocalex/iris/pull/11#pullrequestreview-6458295016) fix(preflight): report every fallback match and survive hostile Python lines<br><sub>Dec 22, commit 0f1bfe6 · inconclusive, 1 suggestion</sub>
+- [iris#10](https://github.com/melocalex/iris/pull/10#pullrequestreview-6458027566) feat(review): read the repository, follow findings, and answer comments<br><sub>Dec 22, commit bed4686 · inconclusive, 3 fixes, 1 suggestion</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
