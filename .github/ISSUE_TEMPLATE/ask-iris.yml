@@ -7,7 +7,7 @@ body:
     id: question
     attributes:
       label: Your question
-      description: Up to 1,500 characters, in any language. This page is public, so leave out private details. Iris is a bot and does not speak for Alex.
+      description: Up to 1,500 characters, in any language. This page is public, so leave out private details. Iris is a bot and does not speak for Alex. She has a daily limit; if there is no reply within a day, use the contact links on the profile.
       placeholder: How do you stop a model from talking its way past a blocker?
     validations:
       required: true

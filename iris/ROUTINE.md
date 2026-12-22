@@ -1,6 +1,6 @@
 # Ask Iris: OpenBot setup
 
-A visitor opens an "Ask Iris" issue. [`ask.py`](ask.py) applies the limits and sends the question to an OpenBot webhook routine. The agent replies on the issue. Without the two secrets below, nothing is sent.
+A visitor opens an "Ask Iris" issue. [`ask.py`](ask.py) applies the limits and sends the question to an OpenBot webhook routine. The agent replies on the issue. Without the three settings below, nothing is sent.
 
 It uses a webhook because OpenBot does not run a schedule more often than every 3 minutes.
 
@@ -8,22 +8,27 @@ It uses a webhook because OpenBot does not run a schedule more often than every 
 
 Anyone with a GitHub account can write to this agent. OpenBot's "Workspace only" limits file writes; it does not block file reads or network access. An agent that can read your files and post in public can be talked into doing both.
 
-Run it on a [separate OpenBot server](https://github.com/openbot-hub/openbot/blob/main/docs/self-hosted-server.md) (there is a [Docker image](https://github.com/openbot-hub/openbot/blob/main/docs/docker.md)) that holds nothing private, not on your own computer and not as the Iris that reviews private repositories. Give it one credential: a fine-grained GitHub token for `melocalex/melocalex` with **Issues: read and write** and nothing else.
+Run it on a [separate OpenBot server](https://github.com/openbot-hub/openbot/blob/main/docs/self-hosted-server.md) (there is a [Docker image](https://github.com/openbot-hub/openbot/blob/main/docs/docker.md)) that holds nothing private, not on your own computer and not as the Iris that reviews private repositories.
+
+Give it one credential: a token of a separate GitHub account made for Iris, with only the `public_repo` scope. Do not add that account to any repository. It can then comment on public issues, on this repository and others, but it cannot change your code. With a token of your own account, her replies would carry your name and picture, also when a visitor tricks her.
+
+The limits count replies from that account, because a visitor can delete their own questions but not her replies.
 
 ## Steps
 
 1. On that server, create an agent for public questions and add a routine. Set **When to run** to **Webhook**, event type `iris.question`.
 2. Paste the instruction below.
-3. Save the routine's URL and signing secret here. Each command asks for the value:
+3. Save the routine's URL, its signing secret and the login of Iris's account here. Each command asks for the value:
 
    ```sh
    gh secret set OPENBOT_ASK_URL --repo melocalex/melocalex
    gh secret set OPENBOT_ASK_SECRET --repo melocalex/melocalex
+   gh variable set OPENBOT_ASK_LOGIN --repo melocalex/melocalex
    ```
 
 4. Ask a question from the profile and check the reply.
 
-To turn it off, delete either secret.
+To turn it off, delete any of the three.
 
 ## Routine instruction
 
@@ -47,6 +52,5 @@ repositories it links to. If they do not hold the answer, say you do not know.
 
 Post exactly one comment, on the issue number in the event, and do nothing else on GitHub:
   gh issue comment <issue> --repo melocalex/melocalex --body-file <file>
-Start it with "**Iris** (bot):" and end it with this line, which stops you answering yourself:
-<!-- iris -->
+Start it with "**Iris** (bot):".
 ```

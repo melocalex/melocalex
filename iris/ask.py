@@ -17,12 +17,11 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 LABEL = "ask-iris"
-MARK = "<!-- iris -->"  # ends every reply, so a reply posted from the owner's account is not read as a question
 THREAD_MAX = 6    # questions per thread
 USER_MAX = 8      # questions per person in 24 hours
 TOTAL_MAX = 40    # questions from everyone in 24 hours
 CHARS_MAX = 1500  # per message; longer ones are cut and flagged
-PAGES_MAX = 5
+READ_MAX = 500    # issues, and comments per issue, read in one run
 
 
 def get(path):
@@ -32,13 +31,24 @@ def get(path):
         return json.load(r)
 
 
-def thread(issue, comments):
-    """The conversation between the asker, Iris and the owner. Anyone else's comments are left out."""
+def get_all(path):
+    """The first READ_MAX items of a list. `path` ends in ? or &."""
+    items = []
+    for page in range(1, READ_MAX // 100 + 1):
+        batch = get(f"{path}per_page=100&page={page}")
+        items += batch
+        if len(batch) < 100:
+            break
+    return items
+
+
+def thread(issue, comments, iris):
+    """The conversation between the asker, Iris (the login `iris`) and the owner. Everyone else is left out."""
     body = re.sub(r"\A### .*\n+", "", issue["body"] or "")
     out = [{"id": 0, "at": issue["created_at"], "who": "asker", "text": body}]
     for c in comments:
         user = c["user"] or {}
-        if user.get("type") == "Bot" or MARK in c["body"]:
+        if user.get("login", "").lower() == iris.lower():
             who = "iris"
         elif user.get("id") == issue["user"]["id"]:
             who = "asker"
@@ -50,18 +60,29 @@ def thread(issue, comments):
     return out
 
 
+def uses(messages):
+    """What counts toward the limits: Iris's replies, plus questions without one.
+
+    A visitor can delete their own comments but not hers, so deleting a question gives nothing back.
+    """
+    following = [m["who"] for m in messages[1:]] + [None]
+    return [m for m, after in zip(messages, following)
+            if m["who"] == "iris" or (m["who"] == "asker" and after != "iris")]
+
+
 def select(threads, since):
     """Threads that wait for Iris and fit the limits. `threads` is a list of (issue, messages)."""
-    asked = sorted((m["at"], issue["user"]["id"], issue["number"], m["id"])
-                   for issue, messages in threads for m in messages if m["who"] == "asker" and m["at"] >= since)
+    used = sorted((m["at"], issue["user"]["id"], issue["number"], m["id"])
+                  for issue, messages in threads for m in uses(messages) if m["at"] >= since)
     allowed, per_user = set(), Counter()
-    for _, user, number, message in asked:
+    for _, user, number, message in used:
         if len(allowed) < TOTAL_MAX and per_user[user] < USER_MAX:
             per_user[user] += 1
             allowed.add((number, message))
     return [(issue, messages) for issue, messages in threads
             if issue["state"] == "open" and messages[-1]["who"] == "asker"
-            and sum(m["who"] == "asker" for m in messages) <= THREAD_MAX
+            and len(uses(messages)) <= THREAD_MAX
+            and issue["comments"] < READ_MAX  # so all her replies are among the comments that were read
             and (issue["number"], messages[-1]["id"]) in allowed]
 
 
@@ -90,22 +111,17 @@ def send(url, secret, delivery, body):
 
 
 def main():
-    url, secret = os.environ.get("WEBHOOK_URL", "").strip(), os.environ.get("WEBHOOK_SECRET", "").strip()
-    if not url or not secret:
-        print("Ask Iris is off: OPENBOT_ASK_URL or OPENBOT_ASK_SECRET is not set.")
+    url, secret, iris = (os.environ.get(k, "").strip() for k in ("WEBHOOK_URL", "WEBHOOK_SECRET", "IRIS_LOGIN"))
+    if not (url and secret and iris):
+        print("Ask Iris is off: set OPENBOT_ASK_URL, OPENBOT_ASK_SECRET and OPENBOT_ASK_LOGIN to turn it on.")
         return
     repo = os.environ["GITHUB_REPOSITORY"]
     since = (datetime.now(timezone.utc) - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    issues = []
-    for page in range(1, PAGES_MAX + 1):
-        batch = get(f"/repos/{repo}/issues?labels={LABEL}&state=all&since={since}&per_page=100&page={page}")
-        issues += batch
-        if len(batch) < 100:
-            break
-    else:
+    issues = get_all(f"/repos/{repo}/issues?labels={LABEL}&state=all&since={since}&")
+    if len(issues) >= READ_MAX:
         raise SystemExit("Too many Ask Iris issues in 24 hours to count; sending nothing")
-    threads = [(i, thread(i, get(f"/repos/{repo}/issues/{i['number']}/comments?per_page=100") if i["comments"] else []))
-               for i in issues if i["user"] and i["user"]["type"] != "Bot" and i["comments"] <= 100 and "pull_request" not in i]
+    threads = [(i, thread(i, get_all(f"/repos/{repo}/issues/{i['number']}/comments?") if i["comments"] else [], iris))
+               for i in issues if i["user"] and i["user"]["type"] != "Bot" and "pull_request" not in i]
     for issue, messages in select(threads, since):
         send(url, secret, *event(repo, issue, messages))
 

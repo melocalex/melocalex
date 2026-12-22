@@ -34,4 +34,5 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           WEBHOOK_URL: ${{ secrets.OPENBOT_ASK_URL }}
           WEBHOOK_SECRET: ${{ secrets.OPENBOT_ASK_SECRET }}
+          IRIS_LOGIN: ${{ vars.OPENBOT_ASK_LOGIN }}
         run: python3 iris/ask.py
