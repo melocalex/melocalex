@@ -23,11 +23,11 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
-- [iris#20](https://github.com/melocalex/iris/pull/20#pullrequestreview-6460088857) feat(linters): add ruff, hadolint, semgrep and eslint as built-in linters<br><sub>Dec 22, commit ccd2789 · inconclusive, 3 suggestions</sub>
+- [iris#22](https://github.com/melocalex/iris/pull/22#pullrequestreview-6460345773) chore(ci): update the profile after each Iris review<br><sub>Dec 22, commit 0958406 · inconclusive, 1 fix, 2 suggestions, 1 before-merge check</sub>
+- [iris#20](https://github.com/melocalex/iris/pull/20#pullrequestreview-6460299210) feat(linters): add ruff, hadolint, semgrep and eslint as built-in linters<br><sub>Dec 22, commit b856bf5 · inconclusive, 1 suggestion</sub>
+- [iris#21](https://github.com/melocalex/iris/pull/21#pullrequestreview-6460188847) feat(review): remember the preferences of a team<br><sub>Dec 22, commit e350a61 · inconclusive, 3 fixes, 1 suggestion, 2 before-merge checks</sub>
 - [iris#17](https://github.com/melocalex/iris/pull/17#pullrequestreview-6459899430) feat(watcher): let signed GitHub events wake the watcher<br><sub>Dec 22, commit 3c9ac65 · inconclusive, 1 suggestion</sub>
 - [iris#19](https://github.com/melocalex/iris/pull/19#pullrequestreview-6459795469) feat(review): explain the change file by file<br><sub>Dec 22, commit 11cc2f0 · inconclusive</sub>
-- [iris#16](https://github.com/melocalex/iris/pull/16#pullrequestreview-6459717237) feat(preflight): run external linters on the changed files<br><sub>Dec 22, commit 2572177 · inconclusive, 1 suggestion</sub>
-- [iris#14](https://github.com/melocalex/iris/pull/14#pullrequestreview-6459619838) fix(preflight): stop comments and quotes from hiding code<br><sub>Dec 22, commit 1ff91c2 · inconclusive</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
