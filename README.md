@@ -30,7 +30,7 @@ Expense-policy simulator: replay 24 weeks of purchases before a new limit goes l
 <sub>TypeScript · USD, BRL, MXN</sub>
 </td>
 <td width="50%" valign="top">
-<b><a href="https://github.com/melocalex/music-store-ai-agent">Aria</a></b> · <a href="https://aria-music-store.streamlit.app/">live demo</a><br>
+<b><a href="https://github.com/melocalex/music-store-ai-agent">Aria</a></b> · <a href="https://aria-music-store.streamlit.app/">demo</a> (sleeps when idle, one click wakes it)<br>
 Portuguese music-store agent: PIX, freight, orders. Every price comes from a tool, never the model.<br>
 <sub>Python · Pydantic AI, guardrails, evals</sub>
 </td>
