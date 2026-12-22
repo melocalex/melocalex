@@ -1,34 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Iris: the model proposes, Python decides. if the model says &quot;LGTM&quot; on this diff, Python returns blocker; if the model quotes a line the diff lacks, Python returns fix · unproven; if the model quotes the added line exactly, Python returns blocker; if the model reads half, claims &quot;complete&quot;, Python returns inconclusive">
 <rect width="1000" height="300" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="0" y="0" width="1000" height="6" rx="3" fill="#14b8a6"/>
 <text x="32" y="52" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" text-anchor="start">Iris</text>
 <text x="92" y="52" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start">the model proposes, Python decides</text>
 <text x="968" y="50" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="end">real output · no API key</text>
 <rect x="32" y="76" width="450" height="196" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="52" y="104" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="start">app/client.py</text>
-<text x="52" y="134" fill="#16a34a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" text-anchor="start">+ import requests</text>
-<text x="52" y="158" fill="#16a34a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" text-anchor="start">+ r = requests.get(url, verify=False, timeout=5)</text>
+<text x="52" y="134" fill="#424a53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" text-anchor="start">+ import requests</text>
+<text x="52" y="158" fill="#424a53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" text-anchor="start">+ r = requests.get(url, verify=False, timeout=5)</text>
 <line x1="52" y1="184" x2="462" y2="184" stroke="#d0d7de"/>
-<text x="52" y="210" fill="#14b8a6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="start">STAGE 0 · 0 LLM TOKENS</text>
+<text x="52" y="210" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="start">STAGE 0 · 0 LLM TOKENS</text>
 <rect x="52" y="224" width="70" height="24" rx="12" fill="#eaeef2"/>
-<text x="62" y="240.32" fill="#ef4444" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">blocker</text>
+<text x="87.0" y="240.32" fill="#cf222e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">blocker</text>
 <text x="136" y="241" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start">TLS certificate verification disabled</text>
 <text x="512" y="100" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="start">IF THE MODEL…</text>
 <text x="968" y="100" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end">PYTHON RETURNS</text>
 <rect x="512" y="116" width="456" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="526" y="137" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">says "LGTM" on this diff</text>
 <rect x="886" y="121" width="70" height="22" rx="11" fill="#eaeef2"/>
-<text x="921.0" y="136" fill="#ef4444" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">blocker</text>
+<text x="921.0" y="136" fill="#cf222e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">blocker</text>
 <rect x="512" y="156" width="456" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="526" y="177" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">quotes a line the diff lacks</text>
 <rect x="836" y="161" width="120" height="22" rx="11" fill="#eaeef2"/>
-<text x="896.0" y="176" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">fix · unproven</text>
+<text x="896.0" y="176" fill="#7d4e00" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">fix · unproven</text>
 <rect x="512" y="196" width="456" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="526" y="217" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">quotes the added line exactly</text>
 <rect x="886" y="201" width="70" height="22" rx="11" fill="#eaeef2"/>
-<text x="921.0" y="216" fill="#ef4444" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">blocker</text>
+<text x="921.0" y="216" fill="#cf222e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">blocker</text>
 <rect x="512" y="236" width="456" height="32" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="526" y="257" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start">reads half, claims "complete"</text>
 <rect x="850" y="241" width="106" height="22" rx="11" fill="#eaeef2"/>
-<text x="903.0" y="256" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">inconclusive</text>
+<text x="903.0" y="256" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">inconclusive</text>
 </svg>
