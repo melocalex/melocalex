@@ -23,11 +23,11 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
+- [tv_project#7](https://github.com/melocalex/tv_project/pull/7#pullrequestreview-6483665269) Fix store-readiness issues: startup, Replay, resume, translations and Worker…<br><sub>Dec 23, commit 2da450a · 5 fixes, 3 suggestions, 5 before-merge checks</sub>
 - [tv_project#1](https://github.com/melocalex/tv_project/pull/1#pullrequestreview-6476174528) feat: split MainScene, certificacao Roku, modo lista e recursos de UX<br><sub>Dec 23, commit cfeb425 · inconclusive, 14 fixes, 5 suggestions, 3 before-merge checks</sub>
 - [Curator-OS#2](https://github.com/melocalex/Curator-OS/pull/2#pullrequestreview-6474438342) Curator World: famous characters speak for themselves, and the Centro has…<br><sub>Dec 23, commit 829e9d6 · 1 suggestion, 3 before-merge checks</sub>
 - [Curator-OS#1](https://github.com/melocalex/Curator-OS/pull/1#pullrequestreview-6473707311) Curator World: three islands joined by a plane you fly yourself<br><sub>Dec 23, commit 495e96a · inconclusive, 2 fixes, 1 suggestion, 3 before-merge checks</sub>
 - [iris#32](https://github.com/melocalex/iris/pull/32#pullrequestreview-6473475321) fix(watcher): apply the layer overrides before a review waits for budget<br><sub>Dec 23, commit 6f224d4 · inconclusive, 1 suggestion</sub>
-- [iris#31](https://github.com/melocalex/iris/pull/31#pullrequestreview-6473335035) feat(watcher): review a pull request that GitHub makes no diff for<br><sub>Dec 23, commit 7dfc884 · inconclusive, 1 suggestion, 1 before-merge check</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
