@@ -23,11 +23,11 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
-- [iris#30](https://github.com/melocalex/iris/pull/30#pullrequestreview-6473092481) feat(chat): talk to the service in a private Telegram chat<br><sub>Dec 23, commit 0c50b39 · inconclusive, 2 suggestions, 1 before-merge check</sub>
+- [iris#30](https://github.com/melocalex/iris/pull/30#pullrequestreview-6473203687) feat(chat): talk to the service in a private Telegram chat<br><sub>Dec 23, commit 6a0f054 · inconclusive, 2 suggestions, 1 before-merge check</sub>
+- [Curator-OS#1](https://github.com/melocalex/Curator-OS/pull/1#pullrequestreview-6473162654) Curator World: three islands joined by a plane you fly yourself<br><sub>Dec 23, commit f811800 · inconclusive, 2 fixes, 3 before-merge checks</sub>
 - [iris#29](https://github.com/melocalex/iris/pull/29#pullrequestreview-6472970476) feat(watcher): review each repository where the App is installed<br><sub>Dec 23, commit a374deb · inconclusive</sub>
 - [iris#28](https://github.com/melocalex/iris/pull/28#pullrequestreview-6472914617) fix(mcp): keep the text of secret files out of alerts and evidence<br><sub>Dec 23, commit f8e1e41 · inconclusive</sub>
 - [iris#27](https://github.com/melocalex/iris/pull/27#pullrequestreview-6472679038) feat(mcp): read a public pull request with no setting<br><sub>Dec 23, commit 45a73fb · inconclusive, 1 suggestion</sub>
-- [Curator-OS#1](https://github.com/melocalex/Curator-OS/pull/1#pullrequestreview-6472657859) Curator World: three islands joined by a plane you fly yourself<br><sub>Dec 23, commit dca2658 · inconclusive, 1 fix, 1 suggestion, 3 before-merge checks</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
