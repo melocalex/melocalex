@@ -23,11 +23,11 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
+- [iris#26](https://github.com/melocalex/iris/pull/26#pullrequestreview-6472630639) feat(mcp): review a pull request of any size<br><sub>Dec 23, commit 6fa7b07 · 1 blocker, 2 fixes, 1 suggestion · Withheld secret files stay in pull.diff (core/pull\_reader.py:192), leaking source via Stage 0 alerts and…</sub>
+- [Curator-OS#2](https://github.com/melocalex/Curator-OS/pull/2#pullrequestreview-6472469751) Curator World: famous characters speak for themselves, and the Centro has…<br><sub>Dec 23, commit 064542e · inconclusive, 1 suggestion, 3 before-merge checks</sub>
 - [Curator-OS#1](https://github.com/melocalex/Curator-OS/pull/1#pullrequestreview-6472404460) Curator World: three islands joined by a plane you fly yourself<br><sub>Dec 23, commit dc1d2de · inconclusive, 2 fixes, 3 before-merge checks</sub>
-- [Curator-OS#2](https://github.com/melocalex/Curator-OS/pull/2#pullrequestreview-6472319798) Curator World: famous characters speak for themselves, and the Centro has…<br><sub>Dec 23, commit 00489a6 · inconclusive, 3 before-merge checks</sub>
 - [iris#25](https://github.com/melocalex/iris/pull/25#pullrequestreview-6461473627) docs(readme): show what Iris does first<br><sub>Dec 22, commit e706d22 · inconclusive, 1 fix, 1 suggestion</sub>
 - [iris#24](https://github.com/melocalex/iris/pull/24#pullrequestreview-6461307353) fix(preflight): read a piece of Python that starts inside a string<br><sub>Dec 22, commit 1a3439e · inconclusive, 3 fixes, 1 suggestion, 1 before-merge check</sub>
-- [iris#23](https://github.com/melocalex/iris/pull/23#pullrequestreview-6460824431) fix(mcp): let a complete review reach a complete verdict<br><sub>Dec 22, commit 0a7f15e · inconclusive, 1 fix, 1 suggestion, 1 before-merge check</sub>
 <!-- iris:reviews:end -->
 
 ## Featured work
