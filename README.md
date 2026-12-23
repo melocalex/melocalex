@@ -23,8 +23,8 @@ A code reviewer where the model can't talk its way past the rules. Stage 0 check
 **Her latest reviews**, straight from GitHub. Each line is what she found at that commit, not how the PR ended.
 
 <!-- iris:reviews:start -->
+- [iris#29](https://github.com/melocalex/iris/pull/29#pullrequestreview-6472944965) feat(watcher): review each repository where the App is installed<br><sub>Dec 23, commit a374deb · inconclusive</sub>
 - [iris#28](https://github.com/melocalex/iris/pull/28#pullrequestreview-6472914617) fix(mcp): keep the text of secret files out of alerts and evidence<br><sub>Dec 23, commit f8e1e41 · inconclusive</sub>
-- [iris#29](https://github.com/melocalex/iris/pull/29#pullrequestreview-6472863950) feat(watcher): review each repository where the App is installed<br><sub>Dec 23, commit abf6509 · inconclusive, 1 suggestion</sub>
 - [iris#27](https://github.com/melocalex/iris/pull/27#pullrequestreview-6472679038) feat(mcp): read a public pull request with no setting<br><sub>Dec 23, commit 45a73fb · inconclusive, 1 suggestion</sub>
 - [Curator-OS#1](https://github.com/melocalex/Curator-OS/pull/1#pullrequestreview-6472657859) Curator World: three islands joined by a plane you fly yourself<br><sub>Dec 23, commit dca2658 · inconclusive, 1 fix, 1 suggestion, 3 before-merge checks</sub>
 - [iris#26](https://github.com/melocalex/iris/pull/26#pullrequestreview-6472630639) feat(mcp): review a pull request of any size<br><sub>Dec 23, commit 6fa7b07 · 1 blocker, 2 fixes, 1 suggestion · Withheld secret files stay in pull.diff (core/pull\_reader.py:192), leaking source via Stage 0 alerts and…</sub>
